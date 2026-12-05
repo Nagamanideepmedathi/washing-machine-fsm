@@ -19,6 +19,21 @@ The system includes an error detection mechanism during the washing process. If 
 7. SPINNING
 8. DONE
 9. ERROR
+## FSM State Transition Diagram
+
+```mermaid
+flowchart TD
+    A[IDLE] --> B[FILLING]
+    B --> C[WASHING]
+    C -->|Timer completed| D[DRAINING1]
+    D --> E[RINSING]
+    E --> F[DRAINING2]
+    F --> G[SPINNING]
+    G --> H[DONE]
+
+    C -->|Error detected| I[ERROR]
+    I -->|Fault cleared and reset| A
+```
 
 ## Key Features
 
