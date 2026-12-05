@@ -48,6 +48,11 @@ gcc washing.c -o washing.exe
 ```powershell
 .\washing.exe
 ```
+## Project Execution Screenshot
+
+The following screenshot shows the successful execution of the Washing Machine FSM program.
+
+![Washing Machine FSM Output](washing-output.png)
 
 ## Project Objective
 
